@@ -4,7 +4,7 @@
 
 1. **Clone the repository**:
     ```bash
-    git clone https://github.com/ZainMirza-2004/F1-tyre-Degradation-Simulation.git
+    git clone https://github.com/ZainMirza-2004/Dhikrly-Web.git
     ```
 
 2. **Install dependencies + run the web app**:
